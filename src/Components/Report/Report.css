@@ -1,0 +1,58 @@
+.report-container {
+     padding: 33px 65px;
+  background: #ebf2f8;
+  min-height: 100vh;
+}
+
+.report-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.report-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-table th {
+  text-align: left;
+  padding: 18px 20px;
+  font-weight: 600;
+  color: #374151;
+  background: #f9fafb;
+  font-size: 16px;
+}
+
+.report-table td {
+  padding: 18px 20px;
+  font-size: 16px;
+  color: #1f2937;
+  border-top: 1px solid #f3f4f6;
+}
+
+.category-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.money {
+  font-weight: 600;
+}
+
+.money.positive {
+  color: #10b981;
+}
+
+.money.negative {
+  color: #ef4444;
+}

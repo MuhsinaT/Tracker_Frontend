@@ -1,0 +1,58 @@
+.custom-navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 20px 10px;
+}
+
+.brand-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #6366f1;
+}
+
+.brand-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Navigation Links */
+.nav-link {
+  font-size: 16px;
+  padding: 6px 14px !important;
+  border-radius: 8px;
+  color: #374151 !important;
+  transition: 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  background: #f3f4f6;
+}
+
+.nav-link.active {
+  background: #eef2ff !important;
+  color: #4f46e5 !important;
+  border-radius: 8px;
+}
+
+/* Toggler Icon */
+.navbar-toggler {
+  border-color: #d1d5db;
+}
+
+.logout-btn {
+  background: #e63946 !important;  
+  color: #fff !important;
+  padding: 6px 14px;
+  border-radius: 8px;
+  margin-left: 10px;
+  transition: 0.2s ease;
+}
+
+
